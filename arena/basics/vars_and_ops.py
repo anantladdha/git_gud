@@ -14,7 +14,7 @@ a , n = 1, 31
 # for i in range(n):
 #     a *= 2 # can you replace this loop with a one liner?
 
-    print(a=2**n) # one liner code
+a=2**n # one liner code
 
 
 # match the correct statements wrt bitwise operators
@@ -24,7 +24,7 @@ print("OR operator:", " ^ ")
 print("XOR operator:", " & ")
 
 
-# correctly matched operators
+print("correctly matched operators")
 print("OR operator:", " | ")
 print("XOR operator:", " ^ ")
 print("AND operator:", " & ")
